@@ -61,6 +61,11 @@ Route::get('/events/soon', function () {
     return view('events.soon', ['title' => 'Coming Soon Events - Akademi Juara']);
 })->name('events.soon');
 
+// Test page route - Akademi Juara Business Profile
+Route::get('/test', function () {
+    return view('test', ['title' => 'Akademi Juara - Excellence in Education']);
+})->name('test');
+
 // routes untuk navigasi section home
 
 
