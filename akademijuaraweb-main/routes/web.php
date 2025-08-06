@@ -63,7 +63,9 @@ Route::get('/events/soon', function () {
 
 // routes untuk navigasi section home
 
-
+Route::get('/test', function () {
+    return view('test', ['title' => 'Reflect - Think better with Reflect']);
+})->name('test');
 
 // Admin Routes
 Route::prefix('admin')->group(function () {
