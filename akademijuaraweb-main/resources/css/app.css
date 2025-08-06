@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+/* Custom Fonts */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Colors */
+:root {
+    --color-primary: #045260;
+    --color-background: #ffffff;
+    --transition-fast: 0.3s ease;
+}
+
+.bg-primary {
+    background-color: var(--color-primary);
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.border-primary {
+    border-color: var(--color-primary);
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
